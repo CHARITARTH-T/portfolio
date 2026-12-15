@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Charitarth T — DevOps Engineer | Multi-Cloud &amp; Kubernetes</title>
+    <meta
+      name="description"
+      content="DevOps Engineer with 2+ years architecting, automating, and operating cloud-native enterprise infrastructure across AWS, Azure, GCP, and on-premises environments."
+    />
+    <meta property="og:title" content="Charitarth T — DevOps Engineer" />
+    <meta
+      property="og:description"
+      content="99.99% Kubernetes uptime, 80% critical CVEs eliminated, 70% faster startup, 50% lower RTO, and multi-cloud Terraform/OpenTofu automation."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070B12' stroke='%2310B981' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%2310B981'%3ECT%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Ambient Mouse Mesh & Cursor Glow -->
+    <canvas id="mesh-canvas" aria-hidden="true"></canvas>
+    <div id="cursor-glow" aria-hidden="true"></div>
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Floating Section Indicator Rail (Desktop) -->
+    <aside class="section-rail" aria-label="Section Quick Navigation">
+      <a href="#hero" class="rail-item active">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">00 // Overview</span>
+      </a>
+      <a href="#impact" class="rail-item">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">01 // Impact</span>
+      </a>
+      <a href="#skills" class="rail-item">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">02 // Technical Skills</span>
+      </a>
+      <a href="#experience" class="rail-item">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">03 // Experience</span>
+      </a>
+      <a href="#projects" class="rail-item">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">04 // Projects</span>
+      </a>
+      <a href="#education" class="rail-item">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">05 // Education &amp; Contact</span>
+      </a>
+    </aside>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="#hero" class="brand" aria-label="Charitarth T Home">
+          <span class="brand-mark">&gt;_ CT</span>
+          <span class="brand-name">Charitarth T</span>
+          <span class="brand-role">/ devops-engineer</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a class="nav-link" href="#impact">Impact</a>
+          <a class="nav-link" href="#skills">Technical Skills</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#education">Education</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button id="cmd-open" type="button" class="btn-kbd" title="Open quick actions">
+            <span>Quick Nav</span>
+            <kbd>Ctrl+K</kbd>
+          </button>
+          <a
+            id="nav-resume-link"
+            class="btn btn-secondary btn-magnetic"
+            href="./assets/CharitarthT_Final.pdf"
+            download="CharitarthT_Resume.pdf"
+          >
+            Resume PDF ↓
+          </a>
+          <a class="btn btn-primary btn-magnetic" href="#contact">Contact Me</a>
+        </div>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M4 7h16M4 12h16M4 17h16"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+        <a class="nav-link" href="#impact">Impact</a>
+        <a class="nav-link" href="#skills">Technical Skills</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#education">Education</a>
+        <div class="mobile-drawer-actions">
+          <a
+            class="btn btn-secondary"
+            href="./assets/CharitarthT_Final.pdf"
+            download="CharitarthT_Resume.pdf"
+          >
+            Resume PDF ↓
+          </a>
+          <a class="btn btn-primary" href="#contact">Contact Me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <!-- ================= 00. HERO ================= -->
+      <section id="hero" class="portfolio-section is-active" aria-labelledby="hero-heading">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="status-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>DevOps Engineer · Hyderabad, India · Open to Opportunities</span>
+            </div>
+
+            <h1 id="hero-heading" class="hero-title">
+              Architecting <span class="gradient-text">Resilient Multi-Cloud</span> Infrastructure.
+            </h1>
+
+            <p class="hero-lead">
+              DevOps Engineer with 2+ years of experience architecting, automating, and operating
+              cloud-native enterprise infrastructure across AWS, Azure, GCP, and on-premises
+              environments. Specializing in CI/CD automation, Kubernetes, Infrastructure as Code
+              (IaC), observability, IAM, and reliability engineering aligned with ISO/IEC 27001 and
+              ISO 9001 standards.
+            </p>
+
+            <div class="hero-ctas">
+              <a class="btn btn-primary btn-magnetic" href="mailto:charitartht99@gmail.com">
+                charitartht99@gmail.com
+              </a>
+              <a
+                class="btn btn-secondary btn-magnetic"
+                href="https://www.linkedin.com/in/charitarth-t"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn ↗
+              </a>
+              <a
+                class="btn btn-secondary btn-magnetic"
+                href="./assets/CharitarthT_Final.pdf"
+                download="CharitarthT_Resume.pdf"
+              >
+                Download Resume ↓
+              </a>
+              <a class="btn btn-secondary btn-magnetic" href="tel:+916305919756">
+                +91 6305919756
+              </a>
+            </div>
+
+            <div class="trust-strip">
+              <span class="trust-strong">Modak Analytics LLP</span>
+              <span class="trust-sep" aria-hidden="true">•</span>
+              <span>B.Tech CSE (9.03 / 10.00 CGPA)</span>
+              <span class="trust-sep" aria-hidden="true">•</span>
+              <span class="trust-accent">ISO/IEC 27001 &amp; ISO 9001</span>
+            </div>
+          </div>
+
+          <aside
+            class="terminal-card interactive-card"
+            aria-label="Interactive Infrastructure Telemetry"
+          >
+            <div class="terminal-bar">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-amber"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="terminal-tabs" role="tablist" aria-label="Telemetry Views">
+                <button
+                  type="button"
+                  class="terminal-tab active"
+                  data-tab="k8s"
+                  data-cmd="kubectl get platform yeedu --wide"
+                >
+                  k8s-status
+                </button>
+                <button
+                  type="button"
+                  class="terminal-tab"
+                  data-tab="iac"
+                  data-cmd="tofu plan -var='envs=5+' --multi-cloud"
+                >
+                  iac-tofu
+                </button>
+                <button
+                  type="button"
+                  class="terminal-tab"
+                  data-tab="sec"
+                  data-cmd="anchore-cli image scan --compliance iso27001"
+                >
+                  sec-audit
+                </button>
+              </div>
+            </div>
+
+            <div class="terminal-body">
+              <div class="terminal-cmd-row">
+                <code id="terminal-cmd" class="terminal-cmd"
+                  >$ kubectl get platform yeedu --wide</code
+                >
+                <button
+                  id="terminal-copy"
+                  type="button"
+                  class="copy-mini-btn"
+                  data-copy="kubectl get platform yeedu --wide"
+                  data-copy-label="Command copied!"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <!-- Panel 1: K8s -->
+              <div class="telemetry-panel active" data-panel="k8s">
+                <div class="telemetry-rows">
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">MULTI-CLOUD</span>
+                    <span class="telemetry-val">AWS · Azure · GCP · On-Premises</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">KUBERNETES</span>
+                    <span class="telemetry-val">99.99% Uptime · Multi-Node · HPA (2–3x)</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">SAAS SCALE</span>
+                    <span class="telemetry-val">20+ Microservices · 20+ Releases / Quarter</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">STARTUP</span>
+                    <span class="telemetry-val">Warm-Start Pre-Init (-70% App Startup Time)</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">RESILIENCE</span>
+                    <span class="telemetry-val">HA / DR Strategy (-50% Recovery Time Objective)</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 2: IaC -->
+              <div class="telemetry-panel" data-panel="iac">
+                <div class="telemetry-rows">
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">IAC STACK</span>
+                    <span class="telemetry-val">Terraform · OpenTofu · CloudFormation · Packer</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">FOOTPRINT</span>
+                    <span class="telemetry-val">100+ Cloud Resources across 5+ Environments</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">SPARK ORCH</span>
+                    <span class="telemetry-val">Ephemeral Compute Ready in &lt; 7 Minutes</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">ONBOARDING</span>
+                    <span class="telemetry-val">1-Click Templates (Days → &lt; 30 Minutes)</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">NETWORKING</span>
+                    <span class="telemetry-val">Multi-Tier AWS VPCs · Subnets · NAT · Sec Groups</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 3: Security & Observability -->
+              <div class="telemetry-panel" data-panel="sec">
+                <div class="telemetry-rows">
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">IAM &amp; RBAC</span>
+                    <span class="telemetry-val">100+ IAM Users/Roles · Keyless 3-Cloud Auth</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">CVE SCAN</span>
+                    <span class="telemetry-val">Anchore CLI &amp; JFrog Xray (-80% Critical CVEs)</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">OBSERVABILITY</span>
+                    <span class="telemetry-val">Grafana · Telegraf · InfluxDB (-50% Response)</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">LOG TRIAGE</span>
+                    <span class="telemetry-val">CloudWatch · Azure Monitor · GCP (-40% Triage)</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="telemetry-key">COMPLIANCE</span>
+                    <span class="telemetry-val">ISO/IEC 27001 &amp; ISO 9001 Audit Controls</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="terminal-status">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span>HEALTHY · ISO/IEC 27001 &amp; ISO 9001 COMPLIANT</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero-pillars">
+          <div class="pillar-item interactive-card">
+            <span class="pillar-tag">01 // DELIVERY</span>
+            <p class="pillar-title">CI/CD &amp; GitOps</p>
+            <p class="pillar-desc">GitHub Actions, Jenkins &amp; Argo CD cutting releases from days to hours.</p>
+          </div>
+          <div class="pillar-item interactive-card">
+            <span class="pillar-tag">02 // PROVISIONING</span>
+            <p class="pillar-title">Multi-Cloud IaC</p>
+            <p class="pillar-desc">Terraform, OpenTofu &amp; Packer managing 100+ resources across 5+ envs.</p>
+          </div>
+          <div class="pillar-item interactive-card">
+            <span class="pillar-tag">03 // RELIABILITY</span>
+            <p class="pillar-title">Kubernetes HA/DR</p>
+            <p class="pillar-desc">99.99% uptime across AWS &amp; Azure with HPA for 2–3x traffic spikes.</p>
+          </div>
+          <div class="pillar-item interactive-card">
+            <span class="pillar-tag">04 // SECURITY</span>
+            <p class="pillar-title">Zero-Trust &amp; Telemetry</p>
+            <p class="pillar-desc">Keyless 3-cloud IAM, Anchore (-80% CVEs) &amp; Grafana observability.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 01. IMPACT METRICS ================= -->
+      <section id="impact" class="portfolio-section" aria-labelledby="impact-heading">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">01 // MEASURED IMPACT</p>
+          <h2 id="impact-heading" class="section-title">Production Reliability &amp; Velocity</h2>
+          <p class="section-subtitle">
+            Quantifiable outcomes delivered across multi-cloud infrastructure, security, and
+            release engineering
+          </p>
+        </div>
+
+        <div class="kpi-grid">
+          <article class="kpi-card interactive-card" data-reveal>
+            <p class="kpi-metric" data-count="99.99" data-decimals="2" data-suffix="%">99.99%</p>
+            <h3 class="kpi-title">Production Uptime</h3>
+            <p class="kpi-detail">Multi-node Kubernetes clusters across AWS &amp; Azure</p>
+          </article>
+
+          <article class="kpi-card interactive-card" data-reveal>
+            <p class="kpi-metric" data-count="80" data-decimals="0" data-suffix="%">80%</p>
+            <h3 class="kpi-title">Critical CVEs Eliminated</h3>
+            <p class="kpi-detail">Pre-release container scanning with Anchore CLI &amp; JFrog Xray</p>
+          </article>
+
+          <article class="kpi-card interactive-card" data-reveal>
+            <p class="kpi-metric" data-count="70" data-decimals="0" data-suffix="%">70%</p>
+            <h3 class="kpi-title">Faster App Startup</h3>
+            <p class="kpi-detail">Warm-start &amp; pre-initialization lowering compute costs</p>
+          </article>
+
+          <article class="kpi-card interactive-card" data-reveal>
+            <p class="kpi-metric" data-count="50" data-decimals="0" data-suffix="%">50%</p>
+            <h3 class="kpi-title">Lower RTO &amp; Response</h3>
+            <p class="kpi-detail">HA/DR architecture &amp; Telegraf/InfluxDB/Grafana pipelines</p>
+          </article>
+
+          <article class="kpi-card interactive-card" data-reveal>
+            <p class="kpi-metric" data-count="30" data-decimals="0" data-prefix="< " data-suffix=" min">
+              &lt; 30 min
+            </p>
+            <h3 class="kpi-title">Client Onboarding</h3>
+            <p class="kpi-detail">Compressed from days via reusable CloudFormation &amp; Azure</p>
+          </article>
+
+          <article class="kpi-card interactive-card" data-reveal>
+            <p class="kpi-metric" data-count="7" data-decimals="0" data-prefix="< " data-suffix=" min">
+              &lt; 7 min
+            </p>
+            <h3 class="kpi-title">Ephemeral Spark Compute</h3>
+            <p class="kpi-detail">Terraform, Bash &amp; Python compute orchestration framework</p>
+          </article>
+        </div>
+
+        <div class="scale-strip" data-reveal>
+          <div class="scale-chip"><strong>20+</strong> Microservices Integrated</div>
+          <div class="scale-chip"><strong>20+</strong> Production Releases / Quarter</div>
+          <div class="scale-chip"><strong>100+</strong> Cloud Resources &amp; IAM Roles</div>
+          <div class="scale-chip"><strong>40%</strong> Faster Cross-Cloud Log Triage</div>
+          <div class="scale-chip"><strong>50GB+</strong> Daily ML Inference Monitored</div>
+        </div>
+      </section>
+
+      <!-- ================= 02. TECHNICAL SKILLS (SEPARATE SECTION) ================= -->
+      <section id="skills" class="portfolio-section" aria-labelledby="skills-heading">
+        <div class="section-header-row" data-reveal>
+          <div class="section-header">
+            <p class="eyebrow">02 // TECHNICAL SKILLS</p>
+            <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">
+              Complete stack across cloud infrastructure, IaC, containers, DevSecOps, observability,
+              programming, and databases
+            </p>
+          </div>
+
+          <div class="skills-controls">
+            <label for="skill-search" class="sr-only">Filter technical skills</label>
+            <input
+              id="skill-search"
+              class="skill-search"
+              type="search"
+              placeholder="Search skills (e.g. OpenTofu, MCP)..."
+            />
+          </div>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Skill Categories">
+          <button type="button" class="filter-btn active" data-filter="all">All Categories (8)</button>
+          <button type="button" class="filter-btn" data-filter="cloud">Cloud &amp; Containers</button>
+          <button type="button" class="filter-btn" data-filter="automation">IaC &amp; CI/CD</button>
+          <button type="button" class="filter-btn" data-filter="security">IAM &amp; Security</button>
+          <button type="button" class="filter-btn" data-filter="observability">Observability</button>
+          <button type="button" class="filter-btn" data-filter="engineering">Code &amp; Databases</button>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card interactive-card" data-category="cloud" data-reveal>
+            <div class="skill-card-head">
+              <h3 class="eyebrow eyebrow-sky">CLOUD PLATFORMS</h3>
+              <span class="skill-count">3 skills</span>
+            </div>
+            <p class="skill-sub">Public &amp; hybrid enterprise infrastructure across multi-cloud regions</p>
+            <div class="pill-wrap">
+              <span class="skill-pill">AWS</span>
+              <span class="skill-pill">Azure</span>
+              <span class="skill-pill">GCP</span>
+            </div>
+          </article>
+
+          <article class="skill-card interactive-card" data-category="cloud" data-reveal>
+            <div class="skill-card-head">
+              <h3 class="eyebrow eyebrow-sky">CONTAINERS &amp; ORCHESTRATION</h3>
+              <span class="skill-count">4 skills</span>
+            </div>
+            <p class="skill-sub">Multi-node K8s clusters, HPA autoscaling, packaging &amp; GitOps</p>
+            <div class="pill-wrap">
+              <span class="skill-pill">Docker</span>
+              <span class="skill-pill">Kubernetes</span>
+              <span class="skill-pill">Helm</span>
+              <span class="skill-pill">Argo CD</span>
+            </div>
+          </article>
+
+          <article class="skill-card interactive-card" data-category="automation" data-reveal>
+            <div class="skill-card-head">
+              <h3 class="eyebrow eyebrow-sky">INFRASTRUCTURE AS CODE</h3>
+              <span class="skill-count">4 skills</span>
+            </div>
+            <p class="skill-sub">Declarative provisioning, immutable images &amp; 1-click templates</p>
+            <div class="pill-wrap">
+              <span class="skill-pill">Terraform</span>
+              <span class="skill-pill">OpenTofu</span>
+              <span class="skill-pill">AWS CloudFormation</span>
+              <span class="skill-pill">Packer</span>
+            </div>
+          </article>
+
+          <article class="skill-card interactive-card" data-category="automation" data-reveal>
+            <div class="skill-card-head">
+              <h3 class="eyebrow eyebrow-sky">CI/CD &amp; AUTOMATION</h3>
+              <span class="skill-count">4 skills</span>
+            </div>
+            <p class="skill-sub">Automated build, vulnerability gating &amp; rapid release pipelines</p>
+            <div class="pill-wrap">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub Actions</span>
+              <span class="skill-pill">Jenkins</span>
+              <span class="skill-pill">Anchore CLI</span>
+            </div>
+          </article>
+
+          <article class="skill-card interactive-card" data-category="security" data-reveal>
+            <div class="skill-card-head">
+              <h3 class="eyebrow eyebrow-sky">IAM, SECURITY &amp; COMPLIANCE</h3>
+              <span class="skill-count">5 skills</span>
+            </div>
+            <p class="skill-sub">Least-privilege access, keyless identity &amp; enterprise audit readiness</p>
+            <div class="pill-wrap">
+              <span class="skill-pill">AWS IAM</span>
+              <span class="skill-pill">RBAC</span>
+              <span class="skill-pill">ISO/IEC 27001</span>
+              <span class="skill-pill">ISO 9001</span>
+              <span class="skill-pill">JFrog Xray</span>
+            </div>
+          </article>
+
+          <article class="skill-card interactive-card" data-category="observability" data-reveal>
+            <div class="skill-card-head">
+              <h3 class="eyebrow eyebrow-sky">OBSERVABILITY &amp; LOGGING</h3>
+              <span class="skill-count">6 skills</span>
+            </div>
+            <p class="skill-sub">Centralized cross-cloud logs, real-time metrics &amp; alert triage</p>
+            <div class="pill-wrap">
+              <span class="skill-pill">CloudWatch</span>
+              <span class="skill-pill">Azure Monitor</span>
+              <span class="skill-pill">GCP Cloud Logging (Log Explorer)</span>
+              <span class="skill-pill">Grafana</span>
+              <span class="skill-pill">Telegraf</span>
+              <span class="skill-pill">InfluxDB</span>
+            </div>
+          </article>
+
+          <article class="skill-card interactive-card" data-category="engineering" data-reveal>
+            <div class="skill-card-head">
+              <h3 class="eyebrow eyebrow-sky">PROGRAMMING</h3>
+              <span class="skill-count">4 skills</span>
+            </div>
+            <p class="skill-sub">Compute orchestration scripts, backend automation &amp; MCP servers</p>
+            <div class="pill-wrap">
+              <span class="skill-pill">Bash</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Java</span>
+              <span class="skill-pill">Model Context Protocol (MCP)</span>
+            </div>
+          </article>
+
+          <article class="skill-card interactive-card" data-category="engineering" data-reveal>
+            <div class="skill-card-head">
+              <h3 class="eyebrow eyebrow-sky">DATABASES &amp; SYSTEMS</h3>
+              <span class="skill-count">4 skills</span>
+            </div>
+            <p class="skill-sub">Relational, time-series telemetry, in-memory cache &amp; Linux administration</p>
+            <div class="pill-wrap">
+              <span class="skill-pill">PostgreSQL</span>
+              <span class="skill-pill">InfluxDB</span>
+              <span class="skill-pill">Redis</span>
+              <span class="skill-pill">Linux</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= 03. EXPERIENCE ================= -->
+      <section id="experience" class="portfolio-section" aria-labelledby="experience-heading">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">03 // EXPERIENCE</p>
+          <h2 id="experience-heading" class="section-title">
+            DevOps Engineer – Modak Analytics LLP
+          </h2>
+          <p class="section-subtitle">
+            Jun 2024 – Present · Hyderabad · Delivering the Yeedu Multi-Cloud Enterprise SaaS
+            Platform
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="card interactive-card" data-reveal>
+            <p class="eyebrow eyebrow-sky">DEVOPS, CI/CD, GITOPS &amp; DELIVERY AUTOMATION</p>
+            <h3 class="card-title">Multi-Cloud SaaS Delivery &amp; Warm-Start</h3>
+            <ul class="bullet-list">
+              <li>
+                Orchestrated deployment of a multi-cloud SaaS platform (<strong>Yeedu</strong>) using
+                Docker and Kubernetes, integrating <strong>20+ microservices</strong> across AWS
+                under quality management standards.
+              </li>
+              <li>
+                Streamlined CI/CD workflows via GitHub Actions and Jenkins, accelerating release
+                cycles from days to hours and supporting <strong>20+ releases per quarter</strong>.
+              </li>
+              <li>
+                Accelerated application startup via warm-start and pre-initialization strategies,
+                improving startup times by <strong>70%</strong> and lowering server compute costs.
+              </li>
+            </ul>
+          </article>
+
+          <article class="card interactive-card" data-reveal>
+            <p class="eyebrow eyebrow-sky">
+              INFRASTRUCTURE AUTOMATION, COMPUTE LIFECYCLE &amp; CLOUD ENGINEERING
+            </p>
+            <h3 class="card-title">Hybrid IaC &amp; Ephemeral Spark Compute</h3>
+            <ul class="bullet-list">
+              <li>
+                Automated cloud resource provisioning across hybrid and public clouds using
+                Terraform, Packer, and CloudFormation, managing <strong>100+ resources</strong>
+                across <strong>5+ environments</strong>.
+              </li>
+              <li>
+                Built a compute orchestration framework using Terraform, Bash, and Python for Spark
+                infrastructure provisioning, delivering user-managed ephemeral compute ready for job
+                execution in <strong>under 7 minutes</strong>.
+              </li>
+            </ul>
+          </article>
+
+          <article class="card interactive-card" data-reveal>
+            <p class="eyebrow eyebrow-sky">CLOUD SECURITY, IAM &amp; NETWORKING</p>
+            <h3 class="card-title">Least-Privilege IAM, VPCs &amp; Keyless Identity</h3>
+            <ul class="bullet-list">
+              <li>
+                Directed AWS account administration, defining and maintaining
+                <strong>100+ IAM users, roles, and policies</strong> with least-privilege RBAC in
+                compliance with security audit frameworks.
+              </li>
+              <li>
+                Architected and operated multi-tier cloud networking across AWS (VPCs, subnets,
+                routing tables, security groups, and NAT gateways) to isolate production workloads.
+              </li>
+              <li>
+                Designed keyless workload identity structures across <strong>3 clouds</strong> — AWS
+                (IAM Instance Profiles), Azure (Managed Identity), and GCP (Service Accounts).
+              </li>
+            </ul>
+          </article>
+
+          <article class="card interactive-card" data-reveal>
+            <p class="eyebrow eyebrow-sky">KUBERNETES, RELIABILITY &amp; HA/DR</p>
+            <h3 class="card-title">99.99% Uptime, RTO Reduction &amp; HPA</h3>
+            <ul class="bullet-list">
+              <li>
+                Engineered highly available Kubernetes clusters across AWS and Azure, managing
+                multi-node pools and maintaining <strong>99.99% uptime</strong> for zero-downtime
+                production workloads.
+              </li>
+              <li>
+                Strengthened platform resilience through targeted HA and DR improvements, slashing
+                Recovery Time Objective (RTO) by <strong>50%</strong> and improving recovery
+                readiness.
+              </li>
+              <li>
+                Configured Kubernetes Horizontal Pod Autoscaling (HPA) to sustain platform stability
+                and sub-second latency during <strong>2–3x traffic spikes</strong>.
+              </li>
+            </ul>
+          </article>
+
+          <article class="card interactive-card" data-reveal>
+            <p class="eyebrow eyebrow-sky">OBSERVABILITY, MONITORING &amp; CUSTOMER DEPLOYMENTS</p>
+            <h3 class="card-title">Unified Telemetry, DevSecOps Scanning &amp; 1-Click Deploys</h3>
+            <ul class="bullet-list">
+              <li>
+                Deployed end-to-end observability pipelines using Telegraf, InfluxDB, and Grafana,
+                decreasing incident response time by <strong>50%</strong>.
+              </li>
+              <li>
+                Centralized telemetry across CloudWatch, Azure Monitor, and GCP Log Explorer,
+                unifying logs across <strong>5+ environments</strong> and reducing log-triage time
+                by <strong>40%</strong>.
+              </li>
+              <li>
+                Enforced container image security scanning using Anchore CLI and JFrog Xray,
+                eliminating <strong>80% of critical vulnerabilities</strong> prior to production
+                release.
+              </li>
+              <li>
+                Enabled single-click customer deployments with reusable AWS CloudFormation and Azure
+                templates, compressing client onboarding time from days to
+                <strong>under 30 minutes</strong>.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= 04. PROJECTS ================= -->
+      <section id="projects" class="portfolio-section" aria-labelledby="projects-heading">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">04 // PROJECTS</p>
+          <h2 id="projects-heading" class="section-title">
+            MLOps Reliability &amp; DevOps Tooling
+          </h2>
+          <p class="section-subtitle">
+            Automated systems built for large-scale model observability and multi-cloud diagnostics
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="card project-card interactive-card" data-reveal>
+            <div class="project-top">
+              <span class="icon-badge" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M3 3v18h18"
+                    stroke="#10B981"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M7 14l4-4 4 3 5-6"
+                    stroke="#10B981"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <span class="impact-badge">50GB+/DAY · -75% DEBUGGING · &gt;95% ACC</span>
+            </div>
+
+            <h3 class="card-title">MLOps: Model Reliability Analysis</h3>
+
+            <ul class="bullet-list">
+              <li>
+                Implemented a post-production monitoring suite for evaluating
+                <strong>10+ ML/DL models</strong> across Regression, Classification, NLP, and CV
+                domains, processing over <strong>50GB of inference data daily</strong>.
+              </li>
+              <li>
+                Built automated evaluation pipelines to detect Data Drift, Prediction Drift, and
+                Performance Drift, reducing manual debugging time by <strong>75%</strong> and
+                sustaining accuracy above <strong>95%</strong>.
+              </li>
+              <li>
+                Integrated Data Quality Analysis across <strong>100+ input features</strong> and
+                configured SHAP/LIME for global and local model explainability.
+              </li>
+            </ul>
+
+            <div class="project-outcome">
+              <strong>Key Outcome:</strong> Sustained &gt;95% model accuracy &amp; cut manual
+              debugging by 75% across 10+ production models.
+            </div>
+
+            <div class="pill-wrap">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">MLOps</span>
+              <span class="skill-pill">Drift Detection</span>
+              <span class="skill-pill">SHAP / LIME</span>
+              <span class="skill-pill">Data Quality</span>
+            </div>
+          </article>
+
+          <article class="card project-card interactive-card" data-reveal>
+            <div class="project-top">
+              <span class="icon-badge" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="4" width="18" height="14" rx="2" stroke="#38BDF8" stroke-width="2" />
+                  <path
+                    d="M7 10l3 2-3 2M12 14h5"
+                    stroke="#38BDF8"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <span class="impact-badge">-60% MTTR · MULTI-CLOUD DIAGNOSTICS</span>
+            </div>
+
+            <h3 class="card-title">MCP Server for DevOps</h3>
+
+            <ul class="bullet-list">
+              <li>
+                Engineered a Model Context Protocol (MCP) server for real-time monitoring of
+                Kubernetes clusters and VMs, streamlining root-cause debugging and lowering Mean Time
+                to Resolution (MTTR) by <strong>60%</strong>.
+              </li>
+              <li>
+                Automated infrastructure health checks and VM bootstrap validation via structured tool
+                interfaces, accelerating environment diagnostics across multi-cloud deployments.
+              </li>
+            </ul>
+
+            <div class="project-outcome">
+              <strong>Key Outcome:</strong> Lowered MTTR by 60% &amp; standardized multi-cloud VM
+              and Kubernetes health diagnostics.
+            </div>
+
+            <div class="pill-wrap">
+              <span class="skill-pill">MCP</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Kubernetes</span>
+              <span class="skill-pill">VM Bootstrap Validation</span>
+              <span class="skill-pill">Health Checks</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= 05. EDUCATION & RECRUITER CTA ================= -->
+      <section id="education" class="portfolio-section" aria-labelledby="education-heading">
+        <div class="edu-card interactive-card" data-reveal>
+          <div class="edu-details">
+            <p class="eyebrow">05 // EDUCATION</p>
+            <h2 id="education-heading" class="card-title">
+              Bachelor of Technology (B.Tech) – Computer Science and Engineering
+            </h2>
+            <p class="edu-school">
+              CVR College of Engineering, Hyderabad · Jun 2020 – May 2024
+            </p>
+          </div>
+          <div class="cgpa-badge">
+            <span class="cgpa-value">9.03 / 10.00</span>
+            <span class="cgpa-label">CGPA</span>
+          </div>
+        </div>
+
+        <div id="contact" class="cta-banner interactive-card" style="margin-top: 24px" data-reveal>
+          <p class="eyebrow">LET&apos;S BUILD RELIABLE SYSTEMS TOGETHER</p>
+          <h2 class="section-title">
+            Available for DevOps, SRE &amp; Cloud Platform Engineering Roles
+          </h2>
+          <p class="section-subtitle">
+            Reach out directly for full-time opportunities, architecture walkthroughs, or technical
+            interviews.
+          </p>
+
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-magnetic" href="mailto:charitartht99@gmail.com">
+              Email: charitartht99@gmail.com
+            </a>
+            <button
+              type="button"
+              class="btn btn-secondary btn-magnetic"
+              data-copy="charitartht99@gmail.com"
+              data-copy-label="Email copied to clipboard!"
+            >
+              Copy Email
+            </button>
+            <a
+              class="btn btn-secondary btn-magnetic"
+              href="https://www.linkedin.com/in/charitarth-t"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              linkedin.com/in/charitarth-t ↗
+            </a>
+            <a class="btn btn-secondary btn-magnetic" href="tel:+916305919756">+91 6305919756</a>
+            <a
+              class="btn btn-secondary btn-magnetic"
+              href="./assets/CharitarthT_Final.pdf"
+              download="CharitarthT_Resume.pdf"
+            >
+              Resume PDF ↓
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Charitarth T · Hyderabad, India</span>
+        <span>Press Ctrl+K / Cmd+K for quick navigation</span>
+      </div>
+    </footer>
+
+    <!-- Command Palette Modal -->
+    <div id="cmd-modal" class="cmd-modal" role="dialog" aria-modal="true" aria-label="Quick Navigation">
+      <div class="cmd-dialog">
+        <div class="cmd-input-wrap">
+          <span>&gt;_</span>
+          <input id="cmd-input" type="text" placeholder="Type a command or section..." autocomplete="off" />
+        </div>
+        <div class="cmd-list">
+          <button type="button" class="cmd-item" data-action="scroll" data-target="#impact">
+            <span>Jump to Measured Impact</span><small>#impact</small>
+          </button>
+          <button type="button" class="cmd-item" data-action="scroll" data-target="#skills">
+            <span>Jump to Technical Skills</span><small>#skills</small>
+          </button>
+          <button type="button" class="cmd-item" data-action="scroll" data-target="#experience">
+            <span>Jump to Experience (Modak Analytics)</span><small>#experience</small>
+          </button>
+          <button type="button" class="cmd-item" data-action="scroll" data-target="#projects">
+            <span>Jump to Projects (MLOps &amp; MCP)</span><small>#projects</small>
+          </button>
+          <button type="button" class="cmd-item" data-action="scroll" data-target="#education">
+            <span>Jump to Education &amp; Contact</span><small>#education</small>
+          </button>
+          <button type="button" class="cmd-item" data-action="download">
+            <span>Download Resume PDF</span><small>CharitarthT_Resume.pdf</small>
+          </button>
+          <button type="button" class="cmd-item" data-action="copy" data-target="charitartht99@gmail.com">
+            <span>Copy Email Address</span><small>charitartht99@gmail.com</small>
+          </button>
+          <button type="button" class="cmd-item" data-action="url" data-target="https://www.linkedin.com/in/charitarth-t">
+            <span>Open LinkedIn Profile</span><small>linkedin.com</small>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
